@@ -1,0 +1,2 @@
+## The greeting for `name`.
+fn hello(name: Str) -> Str = "hello, #{name}"

@@ -1,0 +1,4 @@
+import "./lib.stav" as greet
+
+## The greeting of `lib.stav`, shouted.
+fn hello(name: Str) -> Str = "#{greet.hello(name)}!"
